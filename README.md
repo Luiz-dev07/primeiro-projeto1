@@ -14,12 +14,6 @@ A página contém:
 - Um botão de login
 - Estilização básica para deixar a interface mais agradável
 
-## 📁 Como visualizar
-
-1. Baixe ou clone o repositório:
-
-2. Abra o arquivo `index.html` no seu navegador.
-
 ## 🧠 Objetivo
 
 Este projeto é parte do meu aprendizado inicial em desenvolvimento web.
